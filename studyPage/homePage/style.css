@@ -1,0 +1,280 @@
+body {
+    background-image: linear-gradient(#b0fbd9, #bac0f5df);
+}
+
+h3 {
+    text-align: center;
+    margin: 10px !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 40px !important;
+    font-weight: bold !important;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    /*親要素となるrelativeを配置*/
+    height: 70px;
+    background-color: #333;
+    padding: 0 20px;
+    justify-content: flex-end;
+    /* nav を右端に寄せる */
+    margin: 2px;
+}
+
+.header h1 {
+    position: absolute;
+    /*relativeを基準にabsoluteで絶対配置*/
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    margin: 0;
+    font-size: 55px;
+}
+
+/* メニュー部分 */
+.dropdown {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.dropdown li {
+    position: relative;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px 15px;
+    color: rgb(75, 24, 241);
+    text-decoration: none;
+}
+
+.dropdown li:hover>a {
+    background-color: #7c7878;
+}
+
+/* プルダウン */
+.dropdown-menu ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #565252;
+    min-width: 180px;
+    z-index: 1000;
+}
+
+.dropdown-menu:hover ul {
+    display: block;
+}
+
+.dropdown-menu ul li a {
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.dropdown-menu ul li {
+    list-style-type: none;
+}
+
+#linkBox {
+    display: flex;
+    align-content: space-around;
+    justify-content: center;
+    margin-top: 2%;
+}
+
+.frontBox {
+    background-color: rgb(215, 177, 209);
+    width: 400px;
+    height: 500px;
+    border: #666, solid;
+    border-width: 3px;
+    margin-left: 5%;
+    margin-right: 5%;
+    border-radius: 15px !important;
+}
+
+.frontItem {
+    display: flex;
+    align-content: space-around;
+}
+
+.html_css {
+    width: 50%;
+    height: 30%;
+    margin: 45px;
+}
+
+.html_img {
+    display: flex;
+    justify-content: center;
+}
+
+.javascript {
+    width: 32%;
+    height: 30%;
+}
+
+.node_js {
+    width: 32%;
+    height: 30%;
+}
+
+.react {
+    width: 32%;
+    height: 30%;
+}
+
+.backBox {
+    background-color: rgb(238, 213, 165);
+    width: 400px;
+    height: 500px;
+    border: #666, solid;
+    border-width: 3px;
+    margin-left: 5%;
+    margin-right: 5%;
+    border-radius: 15px !important;
+}
+
+.backItem {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+}
+
+.java {
+    max-width: 99%;
+    max-height: 99%;
+}
+
+.pleiades_all_in_one {
+    max-width: 99%;
+    max-height: 99%;
+}
+
+.java_development_kit {
+    max-width: 99%;
+    max-height: 99%;
+}
+
+.eclipse {
+    max-width: 99%;
+    max-height: 99%;
+}
+
+.backLink {
+    width: 40%;
+    height: 40%;
+    margin: 5%;
+    margin-top: 15%;
+}
+
+
+.dateBox {
+    background-color: rgb(219, 186, 239);
+    width: 400px;
+    height: 500px;
+    border: #666, solid;
+    border-width: 3px;
+    margin-left: 5%;
+    margin-right: 5%;
+    border-radius: 15px !important;
+}
+
+.dateItem {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-around;
+}
+
+.xampp {
+    max-width: 99%;
+    max-height: 99%;
+}
+
+.php {
+    max-width: 99%;
+    max-height: 99%;
+    margin-top: 20%;
+}
+
+.my_sql {
+    max-width: 99%;
+    max-height: 99%;
+}
+
+.sql {
+    max-width: 99%;
+    max-height: 90%;
+}
+
+.datalink {
+    width: 40%;
+    height: 40%;
+    margin: 5%;
+    margin-top: 10%;
+}
+
+
+.netBox {
+    background-color: rgba(244, 245, 157, 0.336);
+    width: 80%;
+    height: 20%;
+    border: #666, solid;
+    border-width: 3px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 2%;
+    border-radius: 15px !important;
+}
+
+.netCont {
+    display: flex;
+    align-content: space-around;
+}
+
+.netItem {
+    width: 15%;
+}
+
+.docker {
+    width: 85%;
+    height: 90%;
+}
+
+.linux {
+    width: 85%;
+    height: 90%;
+}
+
+.github {
+    width: 85%;
+    height: 90%;
+}
+
+.git {
+    width: 85%;
+    height: 90%;
+}
+
+
+.copilot {
+    width: 85%;
+    height: 90%;
+}
+
+.aws {
+    width: 85%;
+    height: 90%;
+}
+
+.android_studio {
+    width: 85%;
+    height: 90%;
+}

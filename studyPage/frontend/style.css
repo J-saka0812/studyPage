@@ -1,0 +1,84 @@
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(#b0fbd9,#bac0f5df);
+}
+
+h2{
+    font-size: 40px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    height: 70px;
+    background-color: #333;
+    padding: 0 20px;
+    justify-content: flex-end;
+    /* nav を右端に寄せる */
+    margin: 2px;
+}
+
+.header h1 {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    color: white;
+    margin: 0;
+    font-size: 55px;
+}
+
+/* メニュー部分 */
+.dropdown {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.dropdown li {
+    position: relative;
+}
+
+.dropdown a {
+    display: block;
+    padding: 10px 15px;
+    color: rgb(75, 24, 241);
+    text-decoration: none;
+}
+
+.dropdown li:hover>a {
+    background-color: #7c7878;
+}
+
+/* プルダウン */
+.dropdown-menu ul {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background-color: #565252;
+    min-width: 180px;
+    z-index: 1000;
+}
+
+.dropdown-menu:hover ul {
+    display: block;
+}
+
+.dropdown-menu ul li a {
+    padding: 10px;
+    white-space: nowrap;
+}
+
+.dropdown-menu ul li {
+    list-style-type: none;
+}
+
+.list li {
+    font-size: 30px;
+}
